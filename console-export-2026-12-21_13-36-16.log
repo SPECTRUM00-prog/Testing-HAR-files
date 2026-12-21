@@ -1,0 +1,50 @@
+Solicitud de origen cruzado bloqueada: La misma política de origen no permite la lectura de recursos remotos en https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092. (Razón: Solicitud CORS sin éxito). Código de estado: (null). 
+Ninguno de los hashes de “sha512” en el atributo de integridad coincide con el contenido de la subfuente en “https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092”. El hash calculado es “z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==”. episodio-1
+Permissions Policy: Skipping unsupported feature name “autoplay”. 2 episodio-1
+Solicitud de origen cruzado bloqueada: La misma política de origen no permite la lectura de recursos remotos en https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092. (Razón: Solicitud CORS sin éxito). Código de estado: (null). 
+Ninguno de los hashes de “sha512” en el atributo de integridad coincide con el contenido de la subfuente en “https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092”. El hash calculado es “z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==”. episodio-1
+El atributo Window.fullScreen está obsoleto y se eliminará en el futuro. main.js:1:16854
+InstallTrigger está obsoleto y será eliminado en el futuro. main.js:1:16854
+onmozfullscreenchange es obsoleto. main.js:1:16854
+onmozfullscreenerror es obsoleto. main.js:1:16854
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+El recurso en "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&display=swap" precargado con un enlace precargado no se usó en unos pocos segundos. Asegúrate de que todos los atributos de la etiqueta de precarga estén configurados correctamente. episodio-1
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “autoplay”. app-BkhQNUBj.js:28:1046
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. app-BkhQNUBj.js:28:1046
+Solicitud de origen cruzado bloqueada: La misma política de origen no permite la lectura de recursos remotos en https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092. (Razón: Solicitud CORS sin éxito). Código de estado: (null). 
+Ninguno de los hashes de “sha512” en el atributo de integridad coincide con el contenido de la subfuente en “https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092”. El hash calculado es “z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==”. tt51593681-1x01
+Permissions Policy: Skipping unsupported feature name “autoplay”. tt51593681-1x01
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. tt51593681-1x01
+Permissions Policy: Skipping unsupported feature name “autoplay”. tt51593681-1x01
+Permissions Policy: Skipping unsupported feature name “encrypted-media”. tt51593681-1x01
+Solicitud de origen cruzado bloqueada: La misma política de origen no permite la lectura de recursos remotos en https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092. (Razón: Solicitud CORS sin éxito). Código de estado: (null). 
+Ninguno de los hashes de “sha512” en el atributo de integridad coincide con el contenido de la subfuente en “https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092”. El hash calculado es “z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==”. tt51593681-1x01
+Se ha proporcionado cookie particionada o acceso de almacenamiento a “https://player.pelisserieshoy.com/f/tt51593681-1x01?et=v1.1797881737.1fd80ed99fbf.c918688efffbd0e2c85eaa807b787e84&etds=v2.6.1797881737.3380383eebebdd21” porque se carga en el contexto de terceros y esta habilitada la partición de estado dinámico. plyr.min.js:1:16378
+MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar. userscript.user.js:3246:30
+MouseEvent.mozInputSource está en desuso. Utilice PointerEvent.pointerType en su lugar. userscript.user.js:3246:30
+Error al analizar el valor para '-webkit-text-size-adjust:100%;'.  Declaración rechazada. app-DuVBEAnM.css:1:3829
+Propiedad desconocida '-moz-osx-font-smoothing'.  Declaración rechazada. plyr.css:1:293
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-ms-track'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:12803
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-ms-fill-upper,.plyr--full-ui input[type=range]::-ms-track'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:12859
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-ms-fill-lower'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:13195
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-ms-thumb'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:13511
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-ms-tooltip'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:13974
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]::-moz-focus-outer'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:14033
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui input[type=range]:focus-visible::-ms-track'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:14587
+Pseudo-clase o pseudo-elemento desconocido '.plyr__progress__buffer::-ms-fill'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:19873
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui.plyr--audio input[type=range]::-ms-track'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:22477
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui.plyr--audio input[type=range]:active::-ms-thumb'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:23353
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui.plyr--video input[type=range]::-ms-track'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:26779
+Pseudo-clase o pseudo-elemento desconocido '.plyr--full-ui.plyr--video input[type=range]:active::-ms-thumb'.  Juego de reglas ignoradas debido a un mal selector. plyr.css:1:27655
+inspect($0, true)
+<html lang="es">
+
